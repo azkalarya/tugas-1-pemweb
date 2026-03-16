@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>tugas1 profil_pribadi Azkal</title>
+        <link rel="stylesheet" href="edite.css">
+    </head>
+
+    <body>
+        <header class="bg">
+        <h1 class="satu">WEBSITE PROFIL PRIBADI</h1>
+        </header>
+
+        <hr>
+        
+        <nav class = "navig">
+        <a href="index.html">PERKENALAN</a>
+        <a href="identitas.html">IDENTITAS</a>
+        <a href="pesan.html">PESAN</a>
+        </nav>
+        
+        <hr>
+
+        <main>
+        <form>
+            <label for="nama">Nama</label><br>
+            <input class="kolom" type="text" name="nama" id="nama" required placeholder="Masukkan nama"><br>
+            <br>
+            <label for="tanggal_lahir">Tanggal Lahir</label><br>
+            <input class="kolom" type="date" name="tanggal_lahir" id="tanggal_lahir"><br>
+            <br>
+            <label for="jenis_kelamin">Jenis Kelamin</label><br>
+            <input class="kolom" type="radio" name="gender" id="pria" value="pria">
+            <label for="Pria">pria</label>
+            <input class="kolom" type="radio" name="gender" id="wanita" value="wanita">
+            <label for="Wanita">wanita</label><br>
+            <br>
+            <label for="alamat">Alamat</label><br>
+            <select class="kolom" name="kota" id="alamat">
+                <option value="">------------</option>
+                <option value="Mataram">Mataram</option>
+            </select><br>
+            <br>
+            <label for="email">E-mail</label><br>
+            <input class="kolom" type="email" name="email" id="email" required placeholder="Masukkan email"><br>
+            <br>
+            <label for="pesan">Pesan</label><br>
+            <textarea class="kolom" name="pesan" id="pesan" rows="5" cols="50" required placeholder="Masukkan pesan"></textarea>
+            <br>
+            <br>
+            <button type="submit"><b>Kirim</b></button>
+            <button type="reset"><b>Reset</b></button>
+
+        </form>
+        </main>
+
+        <footer>
+        <hr>pemrograman web 2026
+        </footer>
+
+    </body>
+</html>

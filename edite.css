@@ -1,0 +1,59 @@
+h1{
+text-align:center;
+}
+footer{
+    text-align: center;
+}
+.bg{
+    background-color: darkslategray;
+    padding:5px;
+    border-radius:10px;
+}
+.satu{
+    color : white;
+}
+.tengah{
+    text-align: center;
+}
+.navig{
+    display: flex;
+    gap:10px;
+    width:fit-content;
+    margin:auto;
+}
+.navig a{
+    text-decoration: none;
+    color: white;
+    background: darkslategrey;
+    padding: 6px 12px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+.navig a:hover{
+    background: slategray;
+    color: black;
+}
+.ktp{
+    background-image: url("background.jpg");
+    padding : 5px;
+    border-radius: 10px;
+    width: 600px;
+    margin: auto;
+}
+.bio{
+    margin: auto;
+}
+.bio td{
+    padding: 0px 20px;
+}
+.text{
+    text-align: justify;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: auto;
+    font-size: 15px;
+}
+form{
+    width: 300px;
+    margin: auto;
+}              
